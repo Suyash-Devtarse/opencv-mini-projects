@@ -1,5 +1,5 @@
 import cv2
-image=cv2.imread("test10.png")
+image=cv2.imread("cv_mini_projects\\02_image_drawing\\test10.png")
 gray=cv2.cvtColor(image,cv2.COLOR_BGR2GRAY)
 _, thresh=cv2.threshold(gray,50,255,cv2.THRESH_BINARY)
 

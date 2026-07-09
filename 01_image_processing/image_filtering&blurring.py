@@ -39,4 +39,4 @@ def blur(src):
         exit()
 
 
-blur("test5.jpg")
+blur("cv_mini_projects\\01_image_processing\\test5.jpg")
